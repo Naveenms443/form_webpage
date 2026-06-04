@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete Form</title>
+</head>
+
+<body>
+    <h1>HTML Form with All Form Tags & Input Types</h1>
+    <form action="#" method="post">
+        <br>
+        <br>
+        <fieldset>
+            <legend>Basic Inputs</legend>
+            <label for="text">Text:</label>
+            <input type="text" id="text" name="text">
+            <br>
+            <br>
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password">
+            <br>
+            <br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email">
+            <br>
+            <br>
+            <label for="number">Number:</label>
+            <input type="number" id="number" name="number">
+            <br>
+            <br>
+            <label for="telephone">Telephone:</label>
+            <input type="tel" id="telephone" name="telephone">
+            <br>
+            <br>
+            <label for="url">Password:</label>
+            <input type="url" id="url" name="url">
+            <br>
+            <br>
+            <label for="search">Search:</label>
+            <input type="search" id="search" name="search">
+            <br>
+            <br>
+        </fieldset>
+        <fieldset>
+            <legend>Date and Time</legend>
+            <label for="date">Date : </label>
+            <input type="date" id="date" name="date">
+            <br>
+            <br>
+            <label for="time">Time : </label>
+            <input type="time" id="time" name="time">
+            <br>
+            <br>
+            <label for="datetime">DateTime Local : </label>
+            <input type="datetime-local" id="datetime" name="datetime">
+            <br>
+            <br>
+            <label for="month">Month : </label>
+            <input type="month" id="month" name="month">
+            <br>
+            <br>
+            <label for="week">Week : </label>
+            <input type="week" id="week" name="week">
+            <br>
+            <br>
+        </fieldset>
+        <fieldset>
+            <legend>Selection Controls</legend>
+            <label for="gender">Gender : </label>
+            <input type="radio" id="gender" name="gender" value="male"> Male
+            <input type="radio" id="gender" name="gender" value="female"> Female
+            <input type="radio" id="gender" name="gender" value="Other"> Other
+            <br>
+            <br>
+            <label for="skills">Skills:</label>
+            <input type="checkbox" id="skills" name="skills" value="HTML"> HTML
+            <input type="checkbox" id="skills" name="skills" value="CSS"> CSS
+            <input type="checkbox" id="skills" name="skills" value="JavaScript"> JavaScript
+            <br>
+            <br>
+            <label for="range">Range: </label>
+            <input type="range" id="range" name="range">
+            <br>
+            <br>
+            <label for="color">Color:</label>
+            <input type="color" id="color" name="color">
+            <br>
+
+        </fieldset>
+        <br>
+
+        <fieldset>
+            <legend>File Upload</legend>
+            <label for="file">Upload File:</label>
+            <input type="file" id="file" name="file">
+            <br>
+
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Comment</legend>
+            <label for="address">Address :</label>
+            <textarea id="address" name="address" rows="10" cols="40"></textarea>
+            <br>
+
+        </fieldset>
+        <br>
+
+        <fieldset>
+            <legend>Select Options</legend>
+            <select id="country" name="country">
+                <option value="India">India</option>
+                <option value="Russia">Russia</option>
+                <option value="SriLanka">Sri Lanka</option>
+            </select>
+            <br>
+            <br>
+            <label>Multiple select :</label>
+            <select multiple>
+                <option value="Python">Python</option>
+                <option value="Java">Java</option>
+                <option value="C++">C++</option>
+                <option value="JavaScript">JavaScript</option>
+            </select>
+            <br>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Datalist Example</legend>
+            <label for="bw">Choose browser:</label>
+            <input id="bw" list="browser">
+            <datalist id="browser">
+                <option value="Google Chrome">
+                <option value="Mozilla Firefox">
+                <option value="Microsoft Edge">
+                <option value="Safari">
+            </datalist>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Progress & Meter</legend>
+            <label>Progress:</label>
+            <progress value="70" min="70" max="100"></progress>
+            <br>
+            <br>
+            <label>Meter:</label>
+            <meter value="8" min="0" max="10"></meter>
+        </fieldset>
+        <br>
+        <br>
+        <fieldset>
+            <legend>Output Example</legend>
+
+            <input type="number" id="num1" value="10">
+            +
+            <input type="number" id="num2" value="20">
+            =
+            <output id="result">30</output>
+        </fieldset>
+        <br>
+        <br>
+        <fieldset>
+            <legend>Buttons</legend>
+
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+            <input type="button" value="Click Me">
+
+            <button type="button">Normal Button</button>
+            <button type="submit">Submit Button</button>
+        </fieldset>
+    </form>
+
+</body>
+
+</html>
